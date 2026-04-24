@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adega e Churrascaria do Dino - Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <h1 class="splash-logo">Adega & Churrascaria<br><span>do Dino</span></h1>
+            <p class="splash-subtitle">A arte do churrasco</p>
+            <div class="swipe-indicator">
+                <p>Arraste para cima para o menu</p>
+                <i class="fas fa-chevron-up bounce"></i>
+            </div>
+        </div>
+    </div>
+
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1 class="logo">Adega & Churrascaria<br><span>do Dino</span></h1>
+            <p class="subtitle">Experiência Topo de Linha</p>
+        </div>
+    </header>
+
+    <main class="menu-container">
+        <div class="categories-wrapper">
+            <nav class="categories">
+                <button class="category-btn active" data-category="entradas">Entradas</button>
+                <button class="category-btn" data-category="especialidades">Especialidades</button>
+                <button class="category-btn" data-category="linguicas">Linguiças</button>
+                <button class="category-btn" data-category="executivo">Executivos</button>
+                <button class="category-btn" data-category="sobremesas">Sobremesas</button>
+                <button class="category-btn" data-category="bebidas_nao_alcoolicas">Bebidas</button>
+                <button class="category-btn" data-category="bebidas_alcoolicas">Álcool</button>
+                <button class="category-btn" data-category="outros">Outros</button>
+            </nav>
+        </div>
+
+        <section id="menu-items" class="menu-items">
+            <!-- Items will be generated here by Javascript -->
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.instagram.com/adegadodino/?hl=pt-br" target="_blank" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/AdegaeChurrascariadoDino/" target="_blank" class="social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/5511998119710" target="_blank" class="social-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:adegadodino@uol.com.br" class="social-btn" title="E-mail"><i class="far fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2026 Adega e Churrascaria do Dino</p>
+        <p><a href="#" id="open-wifi" class="wifi-link"><i class="fas fa-wifi"></i> Acesse nosso Wi-Fi gratuito</a></p>
+        <div class="developer-credits">
+            <a href="https://portifolio-zeta-blue-82.vercel.app/" target="_blank">Desenvolvido por Bielecky</a>
+        </div>
+    </footer>
+
+    <!-- WiFi Modal -->
+    <div id="wifi-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-wifi">&times;</span>
+            <h2>Wi-Fi Gratuito</h2>
+            <p>Conecte-se para aproveitar o máximo da sua experiência.</p>
+            <div class="wifi-info">
+                <p><strong>Rede:</strong> Adega_do_Dino</p>
+                <p><strong>Senha:</strong> Vacaria@254</p>
+            </div>
+            <button id="copy-wifi-btn" class="copy-btn">
+                <i class="fas fa-copy"></i> Copiar Senha
+            </button>
+            <p id="copy-msg" class="copy-msg">Senha copiada!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
