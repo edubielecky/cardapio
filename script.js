@@ -2,19 +2,19 @@ const menuData = {
     entradas: [
         { name: "Torresmo de Rolo", price: "R$ 49,90", desc: "Panceta enrolada, assada e pururucada.", image: "assets/torresmo_rolo.png" },
         { name: "Torresmo Pururuca (cubinhos)", price: "R$ 49,90", desc: "Cubos perfeitos de barriga de porco crocante.", image: "assets/torresmo_pururuca.png" },
-        { name: "Brusqueta da Nonna", price: "R$ 39,90", desc: "Pão italiano tostado, tomate confit.", image: "assets/brusqueta.png" },
+        { name: "Brusqueta da Nonna", price: "R$ 39,90", desc: "Pão com nosso queijo e linguiça na brasa.", image: "assets/brusqueta.png" },
         { name: "Polenta Ouro da Casa", price: "R$ 49,90", desc: "Polenta frita crocante.", image: "assets/polenta.png" },
         { name: "Fritas", price: "R$ 39,50", desc: "A Clássica Perfeita!", image: "assets/fritas.png" }
     ],
     especialidades: [
         { name: "Picanha Premium", variants: [{ name: "Individual", price: "R$ 129,90" }, { name: "Dupla", price: "R$ 239,90" }], desc: "Corte nobre de Picanha.", image: "assets/picanha.png" },
-        { name: "Bife Ancho", variants: [{ name: "Individual", price: "R$ 106,90" }, { name: "Dupla", price: "R$ 209,90" }], desc: "Corte argentino super suculento.", image: "assets/ancho.png" },
-        { name: "Bife de Chorizo", variants: [{ name: "Individual", price: "R$ 106,90" }, { name: "Dupla", price: "R$ 209,90" }], desc: "Corte clássico, maciez e sabor.", image: "assets/chorizo.png" },
-        { name: "Chuleta (T-Bone)", variants: [{ name: "Individual", price: "R$ 129,90" }, { name: "Dupla", price: "R$ 219,90" }], desc: "Contrafilé e filé mignon com osso.", image: "assets/chuleta.png" },
-        { name: "Maminha", variants: [{ name: "Individual", price: "R$ 99,90" }, { name: "Dupla", price: "R$ 199,90" }], desc: "Corte extremamente macio.", image: "assets/maminha.png" },
-        { name: "Fraldinha", variants: [{ name: "Individual", price: "R$ 99,90" }, { name: "Dupla", price: "R$ 199,90" }], desc: "Corte suculento.", image: "assets/fraldinha.png" },
-        { name: "Carré de Cordeiro", price: "R$ 239,90", desc: "Para duas pessoas.", image: "assets/cordeiro.png" },
-        { name: "Salmão", variants: [{ name: "Individual", price: "R$ 96,90" }, { name: "Dupla", price: "R$ 189,90" }], image: "assets/salmao.png" },
+        { name: "Bife Ancho", variants: [{ name: "Individual", price: "R$ 109,90" }, { name: "Dupla", price: "R$ 219,90" }], desc: "Corte argentino super suculento.", image: "assets/ancho.png" },
+        { name: "Bife de Chorizo", variants: [{ name: "Individual", price: "R$ 109,90" }, { name: "Dupla", price: "R$ 219,90" }], desc: "Corte clássico, maciez e sabor.", image: "assets/chorizo.png" },
+        { name: "Chuleta (T-Bone)", variants: [{ name: "Individual", price: "R$ 119,90" }, { name: "Dupla", price: "R$ 229,90" }], desc: "Contrafilé e filé mignon com osso.", image: "assets/chuleta.png" },
+        { name: "Maminha", variants: [{ name: "Individual", price: "R$ 104,90" }, { name: "Dupla", price: "R$ 209,90" }], desc: "Corte extremamente macio.", image: "assets/maminha.png" },
+        { name: "Fraldinha", variants: [{ name: "Individual", price: "R$ 104,90" }, { name: "Dupla", price: "R$ 209,90" }], desc: "Corte suculento.", image: "assets/fraldinha.png" },
+        { name: "Carré de Cordeiro", price: "R$ 249,90", desc: "Para duas pessoas.", image: "assets/cordeiro.png" },
+        { name: "Salmão", variants: [{ name: "Individual", price: "R$ 104,90" }, { name: "Dupla", price: "R$ 209,90" }], image: "assets/salmao.png" },
         { name: "Frango Grelhado", variants: [{ name: "Individual", price: "R$ 84,90" }, { name: "Dupla", price: "R$ 169,80" }], image: "assets/frango.png" }
     ],
     linguicas: [
