@@ -180,6 +180,18 @@ function dismissSplash() {
 // Disable body scrolling initially
 document.body.style.overflow = 'hidden';
 
+// Buffet Info Toggle Logic
+const buffetInfoToggle = document.getElementById('buffet-info-toggle');
+const buffetInfoContent = document.getElementById('buffet-info-content');
+const infoToggleIcon = document.getElementById('info-toggle-icon');
+
+if (buffetInfoToggle && buffetInfoContent && infoToggleIcon) {
+    buffetInfoToggle.addEventListener('click', () => {
+        buffetInfoContent.classList.toggle('expanded');
+        infoToggleIcon.classList.toggle('rotated');
+    });
+}
+
 // WiFi Modal Logic
 const wifiModal = document.getElementById('wifi-modal');
 const openWifiBtn = document.getElementById('open-wifi');
